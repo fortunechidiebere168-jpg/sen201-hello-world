@@ -1,4 +1,4 @@
-# sen201-hello-world
+# SEN201-hello-world
 SEN 201 – Hello World Assignment
 
 Student Name:
